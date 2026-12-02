@@ -1,0 +1,1 @@
+"""SmartLearn LMS FastAPI application."""

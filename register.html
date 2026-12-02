@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — SmartLearn LMS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/auth.css" />
+</head>
+<body>
+  <div class="auth-layout">
+    <!-- Left panel: product intro -->
+    <div class="auth-hero">
+      <h2>Start learning today</h2>
+      <p>Create a free student account and unlock courses, quizzes, and your personal AI study companion.</p>
+      <ul>
+        <li><span class="check">&#10003;</span> Free forever for students</li>
+        <li><span class="check">&#10003;</span> Enroll in any course instantly</li>
+        <li><span class="check">&#10003;</span> Track scores and progress automatically</li>
+        <li><span class="check">&#10003;</span> Ask the AI assistant anything you study</li>
+      </ul>
+    </div>
+
+    <!-- Right panel: the registration form -->
+    <div class="auth-panel">
+      <div class="brand"><span class="brand-logo">SL</span> SmartLearn</div>
+      <h1>Create your student account</h1>
+      <p class="sub">Fill in the details below to get started.</p>
+
+      <div id="alert" class="alert alert-error"></div>
+
+      <form id="register-form" novalidate>
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" placeholder="Jane Doe" autocomplete="name" required />
+          <div class="field-error" id="name-error">Please enter your full name (at least 2 characters).</div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="email" required />
+          <div class="field-error" id="email-error">Please enter a valid email address.</div>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="At least 8 characters" autocomplete="new-password" required />
+          <div class="field-error" id="password-error">Password must be at least 8 characters.</div>
+        </div>
+        <div class="form-group">
+          <label for="confirm-password">Confirm Password</label>
+          <input type="password" id="confirm-password" placeholder="Repeat your password" autocomplete="new-password" required />
+          <div class="field-error" id="confirm-error">Passwords do not match.</div>
+        </div>
+        <button type="submit" id="submit-btn" class="btn btn-primary btn-block btn-lg">Create Account</button>
+      </form>
+
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+      <p class="auth-switch"><a href="index.html">Back to home</a></p>
+    </div>
+  </div>
+
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

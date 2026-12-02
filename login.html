@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In — SmartLearn LMS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/auth.css" />
+</head>
+<body>
+  <div class="auth-layout">
+    <!-- Left panel: product intro -->
+    <div class="auth-hero">
+      <h2>Welcome back to SmartLearn</h2>
+      <p>The AI-powered learning platform that helps you master new skills, track your progress, and study smarter.</p>
+      <ul>
+        <li><span class="check">&#10003;</span> Courses with built-in learning materials</li>
+        <li><span class="check">&#10003;</span> Quizzes with instant scoring</li>
+        <li><span class="check">&#10003;</span> 24/7 AI learning assistant</li>
+        <li><span class="check">&#10003;</span> Progress tracking and performance charts</li>
+      </ul>
+    </div>
+
+    <!-- Right panel: the login form -->
+    <div class="auth-panel">
+      <div class="brand"><span class="brand-logo">SL</span> SmartLearn</div>
+      <h1>Log in to your account</h1>
+      <p class="sub">Enter your email and password to continue learning.</p>
+
+      <!-- Error messages appear here -->
+      <div id="alert" class="alert alert-error"></div>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="email" required />
+          <div class="field-error" id="email-error">Please enter a valid email address.</div>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Your password" autocomplete="current-password" required />
+          <div class="field-error" id="password-error">Please enter your password.</div>
+        </div>
+        <button type="submit" id="submit-btn" class="btn btn-primary btn-block btn-lg">Log In</button>
+      </form>
+
+      <p class="auth-switch">New to SmartLearn? <a href="register.html">Create an account</a></p>
+      <p class="auth-switch"><a href="index.html">Back to home</a></p>
+    </div>
+  </div>
+
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "smartlearn-lms",
+  "private": true,
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "npm run build"
+  },
+  "devDependencies": {
+    "vite": "5.4.11"
+  }
+}
